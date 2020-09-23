@@ -86,7 +86,7 @@ The app is **focused on privacy**, it stores the data safely in Apple servers us
 4. Open the `Money.xcworkspace ` file.
 5. Set up Apple Developer account, change signing and entitlements based on your preferences.
 
-> We are always available on helping you setting up the project. Please contact us if you having trouble running the app in the simulator or your iPhone.
+> We are always available to help you setting up the project. Please contact us if you are having trouble running the app in the simulator or on your iPhone.
 
 ### Project structure
 
