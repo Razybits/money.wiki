@@ -19,7 +19,9 @@ The app is **focused on privacy**, it stores the data safely in Apple servers us
  - Screen lock (Keychain Passcode + Touch ID + Face ID).
  - App Icon shortcut's.
 
-## Future features roadmap
+## Future features
+
+**Roadmap:**
 
  - macOS and iPadOS support.
  - Export data as a .pdf, image or text (`.csv`).
@@ -32,49 +34,56 @@ The app is **focused on privacy**, it stores the data safely in Apple servers us
 
 ## Implementation details
 
- - Code: The app is 4 years old and was implemented using [Swift](https://developer.apple.com/swift/) and [Xcode](https://developer.apple.com/xcode/).
- - Database: initially, the data was stored locally using [Realm](https://realm.io/docs/swift/latest/) but, since we wanted to enable iCloud synchronization, we decided to upgrade the whole app and use [CoreData](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CoreData/index.html) with CloudKit support.
- - Database model:
-  - 
- - Localization: includes English and Portuguese, and the project is prepared to receive other translations.
- - Interface: some parts of the UI is implemented using SwiftUI and others using the Interface Builder.
- - Dependencies:
-    - CocoaPods:
-     - SwiftDate
-     - STRegex
-     - PremierKit
-     - SwiftyAttributes
-     - Dodo
-     - QuickActions
-     - WSLogger
-    - Carthage:
-     - realm/Realm
-     - ReactiveX/RxSwift
-     - whitesmith/WSPopup
-     - kishikawakatsumi/KeychainAccess
- - Test suite: project includes unit tests of the business logic and core functionality.
+ - **Code:** The app is 4 years old and was implemented using [Swift](https://developer.apple.com/swift/) and [Xcode](https://developer.apple.com/xcode/).
+ - **Database:** initially, the data was stored locally using [Realm](https://realm.io/docs/swift/latest/) but, since we wanted to enable iCloud synchronization, we decided to upgrade the whole app and use [CoreData](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CoreData/index.html) with CloudKit support.
+ - **Database model:**
+   - Category (has a name, icon and color)
+   - Transaction (can only be assigned to one Category but can handle multiple Article's and multiple Tag's)
+   - Article (i.e.: transaction X is a Amazon purchase, then the article is what was bought: `SSD disk 512GB`)
+   - Tag (i.e.: `#vacations2020`)
+ - **Localization:** includes English and Portuguese, and the project is prepared to receive other translations.
+ - **Interface:** some parts of the UI is implemented using SwiftUI and others using Interface Builder.
+ - **Dependencies:**
+    - [CocoaPods](https://cocoapods.org):
+     - [SwiftDate](https://github.com/malcommac/SwiftDate) (used to manipulate the date interval for each filter, i.e., current week based on the device time zone)
+     - [STRegex](https://github.com/sharplet/Regex) (easy to use regular expression parser used in storing a custom date interval in the `UserDefaults`)
+     - [PremierKit](https://github.com/ricardopereira/PremierKit) (a bunch of reusable system helpers)
+     - [SwiftyAttributes](https://github.com/eddiekaiger/SwiftyAttributes) (a convenience `NSAttributedString` helper)
+     - [Dodo](https://github.com/evgenyneu/Dodo) (used to display error messages)
+     - [QuickActions](https://github.com/ricardopereira/QuickActions) (used to setup the app icon shortcut to create transactions)
+     - [WSLogger](https://github.com/whitesmith/WSLogger) (used to log messages with level of severity, i.e., debug, info, warning, error)
+    - [Carthage](https://github.com/Carthage/Carthage):
+     - [ReactiveX/RxSwift](https://github.com/ReactiveX/RxSwift) (used to enable easy composition of asynchronous operations and event/data streams)
+     - [whitesmith/WSPopup](https://github.com/whitesmith/WSPopup) (used to show popups, flexible way to show a view to the screen)
+     - [kishikawakatsumi/KeychainAccess](https://github.com/kishikawakatsumi/KeychainAccess) (a simple Swift wrapper for Keychain)
+ - **Test suite:** the project includes unit tests of the business logic and core functionalities.
 
 ## Stack
 
  - Swift 5.3
  - SwiftUI 2.0
  - Minimum deployment target is iOS 14
- - (Legacy) [Realm](https://realm.io/docs/swift/latest/) library but 
+ - iCloud
+ - CoreData
+ - Keychain
+ - Widgets
+ - Siri Intent Extension
 
 ## Requirements
 
- - Apple Developer account
- - CocoaPods v1.8+
- - Carthage
+ - Apple Developer account.
+ - [CocoaPods](https://cocoapods.org) v1.8 or greater.
+ - [Carthage](https://github.com/Carthage/Carthage) v0.33 or greater.
+ - [SwiftGen](https://github.com/SwiftGen/SwiftGen) v6.0 or greater.
  - Xcode 12+
  - iOS 14+
 
 ## Getting Started
 
-1. Install [CocoaPods](https://github.com/CocoaPods/CocoaPods) (v1.8 or greater) and run `pod install`.
-2. Install [Carthage](https://github.com/Carthage/Carthage) (v0.33 or greater) and run `carthage update --platform iOS`.
-3. Install [SwiftGen](https://github.com/SwiftGen/SwiftGen) (v6 or greater) and run `swiftgen`.
-4. Open the `.xcworkspace` file. (i.e. `Money.xcworkspace`).
+1. Install [CocoaPods](https://github.com/CocoaPods/CocoaPods) and run `pod install`.
+2. Install [Carthage](https://github.com/Carthage/Carthage) and run `carthage update --platform iOS`.
+3. Install [SwiftGen](https://github.com/SwiftGen/SwiftGen) and run `swiftgen`.
+4. Open the `Money.xcworkspace ` file.
 5. Set up Apple Developer account, change signing and entitlements based on your preferences.
 
 > We are always available on helping you setting up the project. Please contact us if you having trouble running the app in the simulator or your iPhone.
@@ -147,18 +156,18 @@ pt-PT.lproj
 
 ## Live
 
-The app is available in the [App Store](https://itunes.apple.com/pt/app/money-the-fastest-expense-tracker/id1076339783?l=en). If you want to test the app first, then please request us a promo code using your email contact.
+The app is available in the [App Store](https://itunes.apple.com/pt/app/money-the-fastest-expense-tracker/id1076339783?l=en). If you want to test the app before buying, then please request us a promo code.
 
 ## Documentation
 
-You can see the full wiki at:
+You can see the full Wiki at [https://github.com/razybits/money/wiki](https://github.com/razybits/money/wiki).
 
 ## Acknowledgements
 
 ### Before purchasing
 
-Please check the documentation and test the app. Be aware that it requires knowledge on specific technology
+Please check the documentation before purchasing. Be aware that this app requires knowledge on some Apple specific technologies. We can provide you some guidance but we won't accept feature or enhancement requests.
 
-### If you have trouble
+### Troubleshoot
 
-Contact us if you find any issue or you have doubts on something. The app have been fully tested several times but it may have bugs, if a crash occurs, we are happy to solve them. Just contact us.
+Contact us if you find issues with the setup. The app has been fully tested several times but it may have bugs. If a crash occurs, we are happy to help you to solve the issue. Just contact us.
