@@ -1,3 +1,5 @@
+![Cover](https://github.com/Razybits/razybits.github.io/blob/master/assets/images/money-cover.png?raw=true)
+
 # Welcome to the Money wiki
 
 Money is a **basic income & expense tracker, a budget manager focused on simplicity**. The app helps users to record their daily transactions and review effortlessly their financial data daily, weekly and monthly. Adding transactions is extremely fast and fun because of the nice animations.
