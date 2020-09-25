@@ -48,17 +48,17 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
  - **Interface:** some parts of the UI is implemented using SwiftUI and others using Interface Builder.
  - **Dependencies:**
     - [CocoaPods](https://cocoapods.org):
-     - [SwiftDate](https://github.com/malcommac/SwiftDate) (used to manipulate the date interval for each filter, i.e., current week based on the device time zone)
-     - [STRegex](https://github.com/sharplet/Regex) (easy to use regular expression parser used in storing a custom date interval in the `UserDefaults`)
-     - [PremierKit](https://github.com/ricardopereira/PremierKit) (a bunch of reusable system helpers)
-     - [SwiftyAttributes](https://github.com/eddiekaiger/SwiftyAttributes) (a convenience `NSAttributedString` helper)
-     - [Dodo](https://github.com/evgenyneu/Dodo) (used to display error messages)
-     - [QuickActions](https://github.com/ricardopereira/QuickActions) (used to setup the app icon shortcut to create transactions)
-     - [WSLogger](https://github.com/whitesmith/WSLogger) (used to log messages with level of severity, i.e., debug, info, warning, error)
+      - [SwiftDate](https://github.com/malcommac/SwiftDate) (used to manipulate the date interval for each filter, i.e., current week based on the device time zone)
+      - [STRegex](https://github.com/sharplet/Regex) (easy to use regular expression parser used in storing a custom date interval in the `UserDefaults`)
+      - [PremierKit](https://github.com/ricardopereira/PremierKit) (a bunch of reusable system helpers)
+      - [SwiftyAttributes](https://github.com/eddiekaiger/SwiftyAttributes) (a convenience `NSAttributedString` helper)
+      - [Dodo](https://github.com/evgenyneu/Dodo) (used to display error messages)
+      - [QuickActions](https://github.com/ricardopereira/QuickActions) (used to setup the app icon shortcut to create transactions)
+      - [WSLogger](https://github.com/whitesmith/WSLogger) (used to log messages with level of severity, i.e., debug, info, warning, error)
     - [Carthage](https://github.com/Carthage/Carthage):
-     - [ReactiveX/RxSwift](https://github.com/ReactiveX/RxSwift) (used to enable easy composition of asynchronous operations and event/data streams)
-     - [whitesmith/WSPopup](https://github.com/whitesmith/WSPopup) (used to show popups, flexible way to show a view to the screen)
-     - [kishikawakatsumi/KeychainAccess](https://github.com/kishikawakatsumi/KeychainAccess) (a simple Swift wrapper for Keychain)
+      - [ReactiveX/RxSwift](https://github.com/ReactiveX/RxSwift) (used to enable easy composition of asynchronous operations and event/data streams)
+      - [whitesmith/WSPopup](https://github.com/whitesmith/WSPopup) (used to show popups, flexible way to show a view to the screen)
+      - [kishikawakatsumi/KeychainAccess](https://github.com/kishikawakatsumi/KeychainAccess) (a simple Swift wrapper for Keychain)
  - **Test suite:** the project includes unit tests and integration tests of the business logic and core functionalities.
 
 ## Stack
@@ -169,8 +169,8 @@ You can see the full Wiki at [https://github.com/razybits/money/wiki](https://gi
 
 ### Before purchasing
 
-Please check the documentation before purchasing. Be aware that this app requires knowledge on some Apple specific technologies. We can provide you some guidance but we won't accept feature or enhancement requests.
+Please check the documentation before purchasing. Be aware that this app requires knowledge on Apple specific technologies. We can provide you some guidance but we won't accept feature or enhancement requests.
 
 ### Troubleshoot
 
-Contact us if you find issues with the setup. The app has been fully tested several times but it may have bugs. If a crash occurs, we are happy to help you to solve the issue. Just contact us.
+Contact us if you find issues with the setup. The app has been fully tested several times but it may have bugs. If a crash occurs, we are happy to help you solve the issue. Just [contact us](mailto:support@razybits.com).
