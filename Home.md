@@ -4,7 +4,7 @@
 
 Money is a **basic income & expense tracker, a budget manager focused on simplicity**. The app helps users record their daily transactions and review their financial data daily, weekly, and monthly. Adding transactions is extremely fast and fun because of the excellent animations.
 
-The app is **focused on privacy**. It stores the data safely in Apple servers using [iCloud](https://www.icloud.com) and secure access using technologies like Keychain, Face ID and Touch ID provided by the system (iOS/iPadOS). Unlike many other financial apps, the app doesn't require account creation. The user "account" is the Apple ID that's already signed into the device.
+The app is **focused on privacy**. It stores the data safely in Apple servers using [iCloud](https://www.icloud.com) and it offers secure access using technologies like Keychain, Face ID and Touch ID provided by the system (iOS/iPadOS). Unlike many other financial apps, the app doesn't require account creation. The user "account" is the Apple ID that's already signed into the device.
 
 ## Key features
 
