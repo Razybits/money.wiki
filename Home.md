@@ -31,7 +31,7 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
  - Monthly and/or weekly budgets.
  - Better analytics and monthly reports.
  - Track subscriptions (for apps, services, gyms, etc.).
- - Support of different currencies than the system.
+ - Support different currencies than the system.
  - Add images, location, rich links and more to transactions for more detailed information.
 
 ## Implementation details
