@@ -2,9 +2,9 @@
 
 # Welcome to the Money wiki
 
-Money is a **basic income & expense tracker, a budget manager focused on simplicity**. The app helps users to record their daily transactions and review effortlessly their financial data daily, weekly and monthly. Adding transactions is extremely fast and fun because of the nice animations.
+Money is a **basic income & expense tracker, a budget manager focused on simplicity**. The app helps users record their daily transactions and review their financial data daily, weekly, and monthly. Adding transactions is extremely fast and fun because of the excellent animations.
 
-The app is **focused on privacy**, it stores the data safely in Apple servers using [iCloud](https://www.icloud.com) and secure access using technologies like Keychain, Face ID and Touch ID provided by the system (iOS/iPadOS). Unlike many other financial apps, the app doesn't require an account creation. The user "account" is the Apple ID that's already signed into the device.
+The app is **focused on privacy**. It stores the data safely in Apple servers using [iCloud](https://www.icloud.com) and secure access using technologies like Keychain, Face ID and Touch ID provided by the system (iOS/iPadOS). Unlike many other financial apps, the app doesn't require account creation. The user "account" is the Apple ID that's already signed into the device.
 
 ## Key features
 
@@ -36,8 +36,9 @@ The app is **focused on privacy**, it stores the data safely in Apple servers us
 
 ## Implementation details
 
- - **Code:** The app is 4 years old and was implemented using [Swift](https://developer.apple.com/swift/) and [Xcode](https://developer.apple.com/xcode/).
- - **Database:** initially, the data was stored locally using [Realm](https://realm.io/docs/swift/latest/) but, since we wanted to enable iCloud synchronization, we decided to upgrade the whole app and use [CoreData](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CoreData/index.html) with CloudKit support.
+ - **Code:** the app is 4 years old and is implemented in [Swift](https://developer.apple.com/swift/). The IDE used is [Xcode](https://developer.apple.com/xcode/).
+ - **Architecture:** follows a Reactive MVVM architecture where each screen has its own view model decoupled from the model and the view.
+ - **Database:** initially, the data was stored locally using [Realm](https://realm.io/docs/swift/latest/) but, since we wanted to enable iCloud synchronization, we decided to upgrade the whole app and use [CoreData](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CoreData/index.html) with [CloudKit](https://developer.apple.com/icloud/cloudkit/) support.
  - **Database model:**
    - Category (has a name, icon and color)
    - Transaction (can only be assigned to one Category but can handle multiple Article's and multiple Tag's)
@@ -58,7 +59,7 @@ The app is **focused on privacy**, it stores the data safely in Apple servers us
      - [ReactiveX/RxSwift](https://github.com/ReactiveX/RxSwift) (used to enable easy composition of asynchronous operations and event/data streams)
      - [whitesmith/WSPopup](https://github.com/whitesmith/WSPopup) (used to show popups, flexible way to show a view to the screen)
      - [kishikawakatsumi/KeychainAccess](https://github.com/kishikawakatsumi/KeychainAccess) (a simple Swift wrapper for Keychain)
- - **Test suite:** the project includes unit tests of the business logic and core functionalities.
+ - **Test suite:** the project includes unit tests and integration tests of the business logic and core functionalities.
 
 ## Stack
 
