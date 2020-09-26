@@ -157,7 +157,7 @@ en.lproj
 pt-PT.lproj
 ```
 
-## Live
+## Live version
 
 The app is available in the [App Store](https://itunes.apple.com/pt/app/money-the-fastest-expense-tracker/id1076339783?l=en). If you want to test the app before buying, then please request us a promo code.
 
