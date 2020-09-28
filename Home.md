@@ -85,9 +85,18 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
 
 1. Install [CocoaPods](https://github.com/CocoaPods/CocoaPods) and run `pod install`.
 2. Install [Carthage](https://github.com/Carthage/Carthage) and run `carthage update --platform iOS`.
-3. Install [SwiftGen](https://github.com/SwiftGen/SwiftGen) and run `swiftgen`.
-4. Open the `Money.xcworkspace ` file.
-5. Set up Apple Developer account, change signing and entitlements based on your preferences.
+3. Rename `your.domain.Money` to use your domain. (i.e.: `com.razybits.Money`):
+   - `Money.xcodeproj/project.pbxproj`
+   - `Money/CloudKit/CloudKit.swift`
+   - `Money/Constants.swift`
+   - `Money/Info.plist`
+   - `Money/Money.entitlements`
+   - `MoneyIntentExtension/MoneyIntentExtension.entitlements`
+   - `MoneyWidgets/MoneyWidgetsExtension.entitlements`
+   - `Money/Screen Lock/SecurePasscodeStore.swift`
+4. Install [SwiftGen](https://github.com/SwiftGen/SwiftGen) and run `swiftgen`.
+5. Open the `Money.xcworkspace ` file.
+6. Set up Apple Developer account, change signing and entitlements based on your preferences.
 
 > We are always available to help you setting up the project. Please contact us if you are having trouble running the app in the simulator or on your iPhone.
 
