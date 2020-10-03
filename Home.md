@@ -55,10 +55,7 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
       - [Dodo](https://github.com/evgenyneu/Dodo) (used to display error messages)
       - [QuickActions](https://github.com/ricardopereira/QuickActions) (used to setup the app icon shortcut to create transactions)
       - [WSLogger](https://github.com/whitesmith/WSLogger) (used to log messages with level of severity, i.e., debug, info, warning, error)
-    - [Carthage](https://github.com/Carthage/Carthage):
-      - [ReactiveX/RxSwift](https://github.com/ReactiveX/RxSwift) (used to enable easy composition of asynchronous operations and event/data streams)
-      - [whitesmith/WSPopup](https://github.com/whitesmith/WSPopup) (used to show popups, flexible way to show a view to the screen)
-      - [kishikawakatsumi/KeychainAccess](https://github.com/kishikawakatsumi/KeychainAccess) (a simple Swift wrapper for Keychain)
+      - [WSPopup](https://github.com/whitesmith/WSPopup) (used to show popups, flexible way to show a view to the screen)
  - **Test suite:** the project includes unit tests and integration tests of the business logic and core functionalities.
 
 ## Stack
