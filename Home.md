@@ -73,7 +73,6 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
 
  - Apple Developer account.
  - [CocoaPods](https://cocoapods.org) v1.8 or greater.
- - [Carthage](https://github.com/Carthage/Carthage) v0.33 or greater.
  - [SwiftGen](https://github.com/SwiftGen/SwiftGen) v6.0 or greater.
  - Xcode 12+
  - iOS 14+
@@ -81,8 +80,7 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
 ## Getting Started
 
 1. Install [CocoaPods](https://github.com/CocoaPods/CocoaPods) and run `pod install`.
-2. Install [Carthage](https://github.com/Carthage/Carthage) and run `carthage update --platform iOS`.
-3. Rename `your.domain.Money` to use your domain. (i.e.: `com.razybits.Money`):
+2. Rename `your.domain.Money` to use your domain. (i.e.: `com.razybits.Money`):
    - `Money.xcodeproj/project.pbxproj`
    - `Money/CloudKit/CloudKit.swift`
    - `Money/Constants.swift`
@@ -91,9 +89,9 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
    - `MoneyIntentExtension/MoneyIntentExtension.entitlements`
    - `MoneyWidgets/MoneyWidgetsExtension.entitlements`
    - `Money/Screen Lock/SecurePasscodeStore.swift`
-4. Install [SwiftGen](https://github.com/SwiftGen/SwiftGen) and run `swiftgen`.
-5. Open the `Money.xcworkspace ` file.
-6. Set up Apple Developer account, change signing and entitlements based on your preferences.
+3. Install [SwiftGen](https://github.com/SwiftGen/SwiftGen) and run `swiftgen`.
+4. Open the `Money.xcworkspace ` file.
+5. Set up Apple Developer account, change signing and entitlements based on your preferences.
 
 > We are always available to help you setting up the project. Please contact us if you are having trouble running the app in the simulator or on your iPhone.
 
@@ -102,10 +100,6 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
 **Root:**
 
 ```
-Cartfile
-Cartfile.private
-Cartfile.resolved
-Components\
 Money\
 Money.xcodeproj
 Money.xcworkspace
@@ -123,42 +117,40 @@ swiftgen.yml
 **Source code at `Money\`:**
 
 ```
-AppCoordinator.swift
 AppDelegate.swift
+AppCoordinator.swift
 AppLogger.swift
 AppVersionStatus.swift
-Assets.xcassets
-Categories\
-Cells\
-CloudKit\
-Colors.xcassets
 Constants.swift
-CoreData\
-Create Transaction\
-Dialogs\
 Features.swift
-Generated\
-Info.plist
-LaunchScreen.storyboard
+Assets.xcassets
+Colors.xcassets
 MainViewController.swift
 MainViewController.xib
-Models\
-Money-Bridging-Header.h
-Money.entitlements
 Onboarding\
-Realm (Legacy)\
+Timeline\
+Categories\
+Transactions\
+Create Transaction\
 Screen Lock\
 Search\
 Settings\
 Statistics\
-Styles\
-SwiftUI\
-Timeline\
-Transactions\
 User\
-Utilities\
+Styles\
+Dialogs\
+Models\
 ViewModels\
 Views\
+Cells\
+CloudKit\
+CoreData\
+SwiftUI\
+Utilities\
+Info.plist
+Money-Bridging-Header.h
+Money.entitlements
+LaunchScreen.storyboard
 en.lproj
 pt-PT.lproj
 ```
@@ -169,7 +161,9 @@ The app is available in the [App Store](https://itunes.apple.com/pt/app/money-th
 
 ## Documentation
 
-You can see the full Wiki at [https://github.com/razybits/money/wiki](https://github.com/razybits/money/wiki).
+You can see the general information of this project at [money/wiki](https://github.com/razybits/money/wiki).
+
+The full documentation is available at [money/docs](https://razybits.com/money/docs/latest/).
 
 ## Acknowledgements
 
