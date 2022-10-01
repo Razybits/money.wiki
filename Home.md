@@ -8,8 +8,10 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
 
 ## Key features
 
- - **NEW** iOS 14 configurable widget: Financial Insights.
- - **NEW** iOS 13 Dark mode.
+ - NEW: Export transactions to .CSV or .JSON.
+ - NEW: Source code updated for iOS 15 and 16 (Swift UI 3.0).
+ - Supports iOS 14 widgets: Financial Insights.
+ - Supports iOS 13 Dark Mode.
  - Intuitive and easy to use interface.
  - Categorize transactions and mark them using hashtags.
  - Basic analytics.
@@ -26,17 +28,13 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
 **Roadmap:**
 
  - macOS and iPadOS support.
- - Export data as a .pdf, image or text (`.csv`).
  - Receipt reader using CoreVision.
- - Monthly and/or weekly budgets.
  - Better analytics and monthly reports.
- - Track subscriptions (for apps, services, gyms, etc.).
- - Support different currencies than the system.
  - Add images, location, rich links and more to transactions for more detailed information.
 
 ## Implementation details
 
- - **Code:** the app is 4 years old and is implemented in [Swift](https://developer.apple.com/swift/). The IDE used is [Xcode](https://developer.apple.com/xcode/).
+ - **Code:** the app is 6 years old and is implemented in [Swift](https://developer.apple.com/swift/). The IDE used is [Xcode](https://developer.apple.com/xcode/).
  - **Architecture:** follows a Reactive MVVM architecture where each screen has its own view model decoupled from the model and the view.
  - **Database:** initially, the data was stored locally using [Realm](https://realm.io/docs/swift/latest/) but, since we wanted to enable iCloud synchronization, we decided to upgrade the whole app and use [CoreData](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CoreData/index.html) with [CloudKit](https://developer.apple.com/icloud/cloudkit/) support.
  - **Database model:**
@@ -47,7 +45,7 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
  - **Localization:** includes English and Portuguese, and the project is prepared to receive other translations.
  - **Interface:** some parts of the UI is implemented using SwiftUI and others using Interface Builder.
  - **Dependencies:**
-    - [CocoaPods](https://cocoapods.org):
+    - Swift Packages:
       - [SwiftDate](https://github.com/malcommac/SwiftDate) (used to manipulate the date interval for each filter, i.e., current week based on the device time zone)
       - [STRegex](https://github.com/sharplet/Regex) (easy to use regular expression parser used in storing a custom date interval in the `UserDefaults`)
       - [PremierKit](https://github.com/ricardopereira/PremierKit) (a bunch of reusable system helpers)
@@ -60,9 +58,9 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
 
 ## Stack
 
- - Swift 5.3
- - SwiftUI 2.0
- - Minimum deployment target is iOS 14
+ - Swift 5.7
+ - SwiftUI 3.0
+ - Minimum deployment target is iOS 15
  - iCloud
  - CoreData
  - Keychain
@@ -72,15 +70,13 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
 ## Requirements
 
  - Apple Developer account.
- - [CocoaPods](https://cocoapods.org) v1.8 or greater.
  - [SwiftGen](https://github.com/SwiftGen/SwiftGen) v6.0 or greater.
- - Xcode 12+
- - iOS 14+
+ - Xcode 14+
+ - iOS 15+
 
 ## Getting Started
 
-1. Install [CocoaPods](https://github.com/CocoaPods/CocoaPods) and run `pod install`.
-2. Rename `your.domain.Money` to use your domain. (i.e.: `com.razybits.Money`):
+1. Rename `your.domain.Money` to use your domain. (i.e.: `com.razybits.Money`):
    - `Money.xcodeproj/project.pbxproj`
    - `Money/CloudKit/CloudKit.swift`
    - `Money/Constants.swift`
@@ -89,9 +85,9 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
    - `MoneyIntentExtension/MoneyIntentExtension.entitlements`
    - `MoneyWidgets/MoneyWidgetsExtension.entitlements`
    - `Money/Screen Lock/SecurePasscodeStore.swift`
-3. Install [SwiftGen](https://github.com/SwiftGen/SwiftGen) and run `swiftgen`.
-4. Open the `Money.xcworkspace ` file.
-5. Set up Apple Developer account, change signing and entitlements based on your preferences.
+2. Install [SwiftGen](https://github.com/SwiftGen/SwiftGen) and run `swiftgen`.
+3. Open the `Money.xcworkspace ` file.
+4. Set up Apple Developer account, change signing and entitlements based on your preferences.
 
 > We are always available to help you setting up the project. Please contact us if you are having trouble running the app in the simulator or on your iPhone.
 
@@ -108,8 +104,6 @@ MoneyTests\
 MoneyUITests\
 MoneyWidgets\
 MoneyWidgetsExtension.entitlements
-Podfile
-Podfile.lock
 Resources\
 swiftgen.yml
 ```
