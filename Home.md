@@ -8,8 +8,10 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
 
 ## Key features
 
- - NEW: Export transactions to .CSV or .JSON.
+ - NEW: AI Financial Analysis using ChatGPT API.
+ - NEW: Statistics have been updated with a new look. Now using Swift Charts.
  - NEW: Source code updated for iOS 15 and 16 (Swift UI 3.0).
+ - Export transactions to .CSV or .JSON.
  - Supports iOS 14 widgets: Financial Insights.
  - Supports iOS 13 Dark Mode.
  - Intuitive and easy to use interface.
@@ -28,13 +30,12 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
 **Roadmap:**
 
  - macOS and iPadOS support.
- - Receipt reader using CoreVision.
- - Better analytics and monthly reports.
- - Add images, location, rich links and more to transactions for more detailed information.
+ - Receipt reader using ChatGPT.
+ - Transaction templates.
 
 ## Implementation details
 
- - **Code:** the app is 6 years old and is implemented in [Swift](https://developer.apple.com/swift/). The IDE used is [Xcode](https://developer.apple.com/xcode/).
+ - **Code:** the app is 7 years old and is implemented in [Swift](https://developer.apple.com/swift/). The IDE used is [Xcode](https://developer.apple.com/xcode/).
  - **Architecture:** follows a Reactive MVVM architecture where each screen has its own view model decoupled from the model and the view.
  - **Database:** initially, the data was stored locally using [Realm](https://realm.io/docs/swift/latest/) but, since we wanted to enable iCloud synchronization, we decided to upgrade the whole app and use [CoreData](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CoreData/index.html) with [CloudKit](https://developer.apple.com/icloud/cloudkit/) support.
  - **Database model:**
@@ -90,6 +91,10 @@ The app is **focused on privacy**. It stores the data safely in Apple servers us
 4. Set up Apple Developer account, change signing and entitlements based on your preferences.
 
 > We are always available to help you setting up the project. Please contact us if you are having trouble running the app in the simulator or on your iPhone.
+
+### ChatGPT
+
+To enable the AI financial analysis, you need to assign your ChatGPT API key in the `CHAT_GPT_ACCESS_TOKEN` global var.
 
 ### Project structure
 
